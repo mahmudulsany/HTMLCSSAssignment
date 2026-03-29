@@ -2,10 +2,11 @@ body {
     font-family: 'Verdana', sans-serif;
     background-color:whitesmoke;
     line-height: 1.6;
+    margin:0;
 }
 
 .container{
-    width:80%;
+    max-width: 1000px;
     margin: auto;
     background-color:white;
 }
@@ -22,6 +23,7 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    padding:10px 20px;
 }
 
 .logo {
@@ -29,14 +31,16 @@ header {
     font-weight: bold;
     background-color:darkorange;
     color: white;
+    padding:10px;
 }
 
 nav ul {
+    list-style:none;
     font-size:20px;
     display:flex;
-    justify-content:space-around;
-    gap: 50px;
-    padding:25px;
+    justify-content:center;
+    gap: 30px;
+    padding:15px;
 }
 
 nav ul li a {
@@ -44,26 +48,22 @@ nav ul li a {
     color: black;
 }
 
-.main-content {
-    margin-bottom: 40px;
-}
-
 .main-image {
     display:block;
     width: 90%;
     margin: auto;
-    height: 370px;
+    height: auto;
     object-fit: cover;
 }
 
 .products-grid {
     display: flex;
-    justify-content: space-between;
+    flex-wrap: wrap;
     gap: 20px;
 }
 
 .product-item {
-    flex: 1;
+    flex: 1 1 300px;
     background: wheat;
     padding: 10px;
     text-align: left;
@@ -78,6 +78,7 @@ nav ul li a {
 
 .contact-section {
     display: flex;
+    flex-wrap:wrap;
     justify-content: space-between;
     gap: 50px;
 }
@@ -94,3 +95,6 @@ nav ul li a {
     margin-bottom: 30px;
 }
 
+nav a{
+    font-weight:bold;
+}
